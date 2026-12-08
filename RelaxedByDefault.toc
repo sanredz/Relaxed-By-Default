@@ -2,9 +2,10 @@
 ## Title: Relaxed by Default
 ## Notes: The required Playstyle box in Looking For Group starts on Relaxed instead of empty.
 ## Author: Sanjin Redzepagic
-## Version: 1.0.0
+## Version: @project-version@
 ## X-Curse-Project-ID: 1861005
 ## X-Website: https://github.com/sanredz/Relaxed-By-Default
+## X-License: All Rights Reserved
 ## IconTexture: Interface\Icons\Spell_Holy_Serendipity
 
 RelaxedByDefault.lua

@@ -7,3 +7,5 @@ When you list yourself or a group in Looking For Group, the required Playstyle b
 - No settings, no UI, no saved data.
 
 Install, done.
+
+![Looking For Group with Relaxed already picked](media/screenshot.png)

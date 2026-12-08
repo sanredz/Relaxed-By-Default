@@ -7,3 +7,5 @@ Listing yourself or a group in Looking For Group asks for a Playstyle every time
 - No settings, no UI, no saved data.
 
 Install, done.
+
+![Looking For Group with Relaxed already picked](https://raw.githubusercontent.com/sanredz/Relaxed-By-Default/main/media/screenshot.png)

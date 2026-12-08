@@ -3,3 +3,4 @@ package-as: RelaxedByDefault
 ignore:
   - README.md
   - CURSEFORGE.md
+  - media
